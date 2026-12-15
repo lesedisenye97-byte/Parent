@@ -51,8 +51,14 @@ function Login() {
     // else navigate to the students dashboard
       if (role === 'teacher') {
         navigate('/dashboard')
-      } else {
-        navigate('/students')
+      } 
+
+      if (role === 'parent') {
+        navigate('/parent-dashboard')
+      }
+
+      if (role === 'student') {
+        navigate('/student-dashboard')
       }
          
     }
